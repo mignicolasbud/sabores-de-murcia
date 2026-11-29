@@ -77,7 +77,13 @@
                     <article class="food-card">
 
                         <img
-                            src="./img/pisto.jpg"
+                            src="./img/pisto.jpg?width=800"
+                            srcset="
+                                ./img/pisto.jpg?width=400 400w,
+                                ./img/pisto.jpg?width=800 800w,
+                                ./img/pisto.jpg?width=1200 1200w
+                            "
+                            sizes="(max-width: 700px) 100vw, 50vw"
                             alt="Pisto Murciano tradicional"
                         >
 
@@ -124,7 +130,13 @@
                     <article class="food-card">
 
                         <img
-                            src="./img/paparajotes.jpg"
+                            src="./img/paparajotes.jpg?width=800"
+                            srcset="
+                                ./img/paparajotes.jpg?width=400 400w,
+                                ./img/paparajotes.jpg?width=800 800w,
+                                ./img/paparajotes.jpg?width=1200 1200w
+                            "
+                            sizes="(max-width: 700px) 100vw, 50vw"
                             alt="Paparajotes tradicionales murcianos"
                         >
 
